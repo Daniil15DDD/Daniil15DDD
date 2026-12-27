@@ -1,0 +1,16 @@
+name: Status card
+description: Draws .github/status.svg from status.json and saves it to the repository
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        python3 -m venv "$RUNNER_TEMP/v"
+        "$RUNNER_TEMP/v/bin/pip" install -q fonttools==4.60.1 brotli==1.1.0
+        "$RUNNER_TEMP/v/bin/python" "$GITHUB_ACTION_PATH/card.py" status.json .github/status.svg
+        git add .github/status.svg
+        git diff --cached --quiet && exit 0
+        git config user.name "github-actions[bot]"
+        git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+        git commit -m "Redraw status card"
+        git push
