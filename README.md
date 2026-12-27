@@ -1,18 +1,24 @@
 <div align="center">
 
-<a href="https://ko-fi.com/barabashka123"><img src="https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
-
-<br><br>
-
 <a href="https://github.com/Daniil15DDD?tab=repositories"><img src="assets/banner.webp" alt="My apps: ORBT, Pulse and PhonePad" width="100%"></a>
 
-<br><br>
-
-<a href="https://github.com/Daniil15DDD/ORBT"><img src="https://img.shields.io/badge/ORBT-111?style=for-the-badge&logo=apple&logoColor=white" alt="ORBT"></a>
-<a href="https://github.com/Daniil15DDD/PhonePad"><img src="https://img.shields.io/badge/PhonePad-111?style=for-the-badge&logo=tailscale&logoColor=white" alt="PhonePad"></a>
-<a href="https://github.com/Daniil15DDD/Pulse"><img src="https://img.shields.io/badge/Pulse-111?style=for-the-badge&logo=python&logoColor=white" alt="Pulse"></a>
-<a href="https://github.com/Daniil15DDD/quillcheck"><img src="https://img.shields.io/badge/quillcheck-111?style=for-the-badge&logo=github&logoColor=white" alt="quillcheck"></a>
-<a href="https://github.com/Daniil15DDD/AutoDrill-Reworked-"><img src="https://img.shields.io/badge/AutoDrill-111?style=for-the-badge&logo=github&logoColor=white" alt="AutoDrill"></a>
-<a href="https://github.com/Daniil15DDD/Clock-Mod-KTK"><img src="https://img.shields.io/badge/Clock%20Mod-111?style=for-the-badge&logo=github&logoColor=white" alt="Clock Mod"></a>
-
 </div>
+
+### I build small apps that look good and do one thing well.
+
+Working products, not tutorials: designed, built, documented and free to use.
+
+| | What it is | Why it was hard | Built with |
+| --- | --- | --- | --- |
+| **[ORBT](https://github.com/Daniil15DDD/ORBT)** | Album art and a player in the macOS menu bar and on the lock screen | Stays around 1% CPU while music plays | Swift, SwiftUI, AppKit |
+| **[PhonePad](https://github.com/Daniil15DDD/PhonePad)** | Control a Windows PC from a phone browser, with nothing to install on the phone | Live video at up to 60 fps, encoded on the graphics card | Go, WebRTC, FFmpeg |
+| **[Pulse](https://github.com/Daniil15DDD/Pulse)** | A private dashboard for Oura Ring data | Needs only Python, no other packages, and draws its moving pictures with custom WebGL | Python, JavaScript, WebGL |
+| **[QuillCheck](https://github.com/Daniil15DDD/quillcheck)** | A second read for your writing, with a Word add-in | The language models run on your own computer | Python, PyTorch, Transformers |
+
+Game mods: [AutoDrill Reworked](https://github.com/Daniil15DDD/AutoDrill-Reworked-) and [Clock Mod](https://github.com/Daniil15DDD/Clock-Mod-KTK).
+
+**What I care about:** clean design, fast apps, and keeping people's data on their own device.
+
+**Open to work:** websites, desktop apps and internal tools. [Send me a message](https://github.com/Daniil15DDD/Daniil15DDD/issues/new?title=Work%20enquiry) (it is public, so please leave out private details).
+
+<a href="https://ko-fi.com/barabashka123"><img src="https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
