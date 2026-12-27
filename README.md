@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.webp" alt="Two hands made of dots reach for each other, then turn into ORBT, Pulse, PhonePad and QuillCheck" width="100%">
+<img src="assets/hero.webp" alt="Two ASCII hands reach for each other, turn into dots, then into ORBT, Pulse, PhonePad and QuillCheck" width="100%">
 
 <img src="assets/stack.svg" alt="Swift, Go, Python, JavaScript, HTML, CSS, WebGL, PyTorch, Transformers, FFmpeg, WebRTC, SQLite" width="100%">
 
