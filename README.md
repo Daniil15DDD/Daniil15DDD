@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.webp" alt="Dots that spell Daniil, then turn into ORBT, Pulse, PhonePad and QuillCheck" width="100%">
+<img src="assets/hero.webp" alt="Two hands made of dots reach for each other, then turn into ORBT, Pulse, PhonePad and QuillCheck" width="100%">
 
 <img src="assets/stack.svg" alt="Swift, Go, Python, JavaScript, HTML, CSS, WebGL, PyTorch, Transformers, FFmpeg, WebRTC, SQLite" width="100%">
 
@@ -8,7 +8,7 @@
 
 <a href="https://github.com/Daniil15DDD/ORBT"><img src="assets/orbt.webp" alt="ORBT: album art in the Mac menu bar" width="49%"></a>
 <a href="https://github.com/Daniil15DDD/Pulse"><img src="assets/pulse.webp" alt="Pulse: your Oura Ring data, kept private" width="49%"></a>
-<a href="https://github.com/Daniil15DDD/PhonePad"><img src="assets/phonepad.webp" alt="PhonePad: your PC, live in a phone browser" width="49%"></a>
+<a href="https://github.com/Daniil15DDD/PhonePad"><img src="assets/phonepad.webp" alt="PhonePad: your PC, live on your phone" width="49%"></a>
 <a href="https://github.com/Daniil15DDD/quillcheck"><img src="assets/quillcheck.webp" alt="QuillCheck: a second read for your writing" width="49%"></a>
 
 <br><br>
