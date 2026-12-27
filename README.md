@@ -13,7 +13,8 @@
 
 <br><br>
 
-<a href="https://github.com/Daniil15DDD/Daniil15DDD/issues/new?title=Work%20enquiry"><img src="assets/btn-message.webp" alt="Work with me" height="40"></a>&nbsp;
+<a href="mailto:Daniil.daschinski@gmail.com"><img src="assets/btn-email.webp" alt="Email me" height="40"></a>&nbsp;
+<a href="https://www.linkedin.com/in/daniil-daschinski-6a61263b7"><img src="assets/btn-linkedin.webp" alt="LinkedIn" height="40"></a>&nbsp;
 <a href="https://ko-fi.com/barabashka123"><img src="assets/btn-kofi.webp" alt="Buy me a coffee" height="40"></a>
 
 <br><br>
